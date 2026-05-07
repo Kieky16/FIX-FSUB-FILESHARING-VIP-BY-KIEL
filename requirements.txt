@@ -1,0 +1,10 @@
+# =========================================================
+# REQUIREMENTS FILE
+# Dependency package bot
+# =========================================================
+
+pyrogram==2.0.106
+tgcrypto
+motor
+pymongo
+dnspython
